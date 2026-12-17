@@ -8,4 +8,10 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  css: {
+    // Prevent Vite from picking up any ancestor directory's postcss.config.* (e.g. Tailwind v3)
+    postcss: {
+      plugins: [],
+    },
+  },
 })
